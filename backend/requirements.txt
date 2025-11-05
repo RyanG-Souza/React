@@ -1,0 +1,8 @@
+flask
+fdb
+python-dotenv
+sqlalchemy==2.0.2
+sqlalchemy-firebird==2.1
+flask-pydantic
+flask-cors
+pydantic-settings
